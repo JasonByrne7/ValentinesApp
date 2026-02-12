@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="home fade-in">
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="initials">J & E</div>
+    </div>
+
+    <!-- Background music -->
+    <audio id="bg-music">
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating hearts -->
+    <div class="hearts"></div>
+
+    <div class="container glass">
+        <h1 class="title">Happy Valentine's Day, my love ❤️</h1>
+
+        <img src="us.jpeg" class="main-photo" alt="Us">
+
+        <p class="subtitle">This is just for you baby</p>
+
+        <!-- Play Music Button -->
+        <button onclick="playMusic()" class="btn main-btn">
+            Play Music 🎶
+        </button>
+
+        <!-- Continue Button -->
+        <button onclick="location.href='ask.html'" class="btn main-btn">
+            Click me
+        </button>
+    </div>
+
+</body>
+</html>
